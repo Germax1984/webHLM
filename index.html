@@ -1,834 +1,304 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hasta Luego Mascotas | Traslado y Cremación Individual</title>
-    <!-- Fuente de Google para que quede sobrio y moderno -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <!-- Iconos de FontAwesome para el teléfono y WhatsApp -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-   <link rel="icon" type="image/jpeg" href="favi.6.jpeg">
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-5DWDT2CBMT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-5DWDT2CBMT');
-</script>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', sans-serif;
-        }
-
-        body {
-            background-color: #f7f4ef !important;
-            color: #2c3e50;
-            line-height: 1.6;
-            padding-bottom: -100; /* <--- Esto hace que la página sea un poquito más larga abajo, dejando ver el footer entero por encima de los botones flotantes */
-        }
-
-        /* HEADER / HERO SECTION */
-      .hero {
-            position: relative;
-            background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.72)), url('imagen-Webportada.jpeg') no-repeat center center/cover;
-            color: #fff;
-            text-align: center;
-            padding: 70px 20px 80px 20px;
-        }
-
-        .logo-container {
-            margin-bottom: 18px;
-        }
-
-        .marca-superior {
-            display: block;
-            font-family: 'Marck Script', cursive;
-            font-size: 2.6rem;
-            color: #ffffff;
-            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
-            line-height: 1.1;
-        }
-
-        .slogan {
-            font-size: 1rem;
-            color: #e5e7eb;
-            margin-top: 4px;
-            letter-spacing: 0.5px;
-            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
-        }
-
-        .titulo-servicio {
-            font-size: 3.4rem;
-            font-weight: 700;
-            color: #ffffff;
-            max-width: 800px;
-            margin: 10px auto 18px auto;
-            line-height: 1.15;
-            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
-        }
-
-        .texto-golpe-vista {
-            font-size: 1.15rem;
-            line-height: 1.55;
-            color: #f8f9fa;
-            max-width: 650px;
-            margin: 0 auto 28px auto;
-            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.9);
-            font-weight: 400;
-        }
-
-        .btn-urgente {
-            display: inline-block;
-            background-color: #ffffff;
-            color: #1f2937;
-            font-weight: 700;
-            font-size: 1.05rem;
-            text-decoration: none;
-            padding: 16px 30px;
-            border-radius: 10px;
-            margin-bottom: 24px;
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-            transition: transform 0.2s ease, background-color 0.2s ease;
-        }
-
-        .btn-urgente:hover {
-            background-color: #f3f4f6;
-            transform: translateY(-2px);
-        }
-
-        .badge-servicio {
-            display: inline-block;
-            background: rgba(0, 0, 0, 0.55);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            padding: 10px 20px;
-            border-radius: 30px;
-            font-size: 0.95rem;
-            color: #ffffff;
-            backdrop-filter: blur(4px);
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-        }
-
-        .badge-servicio strong {
-            color: #72efdd;
-        }
-
-        .hero-text {
-            font-size: 1.15rem;
-            max-width: 600px;
-            margin: 0 auto 30px auto;
-            color: #e5e7eb;
-            font-weight: 400;
-        }
-
-          /* ==========================================
-           SECCIÓN DE OPCIONES Y TARJETAS (NUEVO)
-           ========================================== */
-
-        .opciones-seccion {
-            background-color: #f2f5f8; /* Fondo suave para que no choque con la portada */
-            padding: 40px 20px 50px 20px;
-            text-align: center;
-        }
-
-        .opciones-seccion h2 {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            font-size: 2.2rem;
-            color: #2c3e50;
-            margin-bottom: 30px;
-        }
-.opciones-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 30px; /* Espacio generoso para que no se choquen */
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
-}
-
-
-.tarjeta-opcion {
-    background: #ffffff;
-    border-radius: 14px;
-    padding: 22px;
-    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
-    transition: transform 0.2s ease;
-    text-align: center;
-    font-family: 'Montserrat', sans-serif;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-.tarjeta-opcion:hover {
-    transform: translateY(-5px);
-}
-
-.img-contenedor {
-    width: 100%;
-    height: 220px;
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 15px;
-}
-
-.img-contenedor img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.tarjeta-opcion h3 {
-    font-size: 1.3rem;
-    color: #2c3e50;
-    margin-bottom: 10px;
-    font-weight: 700;
-}
-
-.tarjeta-opcion p {
-    font-size: 0.95rem;
-    color: #666;
-    line-height: 1.5;
-    margin-bottom: 15px;
-}
-
-.btn-vet-whatsapp {
-    display: inline-block;
-    background-color: #25D366;
-    color: #ffffff;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 700;
-    font-size: 0.9rem;
-    padding: 12px 18px;
-    border-radius: 8px;
-    text-decoration: none;
-    transition: background-color 0.2s ease;
-    margin-top: auto;
-}
-
-.btn-vet-whatsapp:hover {
-    background-color: #1ebe57;
-}
-
-         /* ==========================================
-           ESTILOS SECCIÓN INFO (Quiénes somos, etc.)
-           ========================================== */
-
-        .info-seccion {
-            background-color: #ffffff; /* Fondo blanco limpio para esta sección */
-            padding: 60px 20px;
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        .info-contenedor {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .info-bloque {
-            margin-bottom: 45px;
-            text-align: left; /* Alineado a la izquierda para una lectura cómoda tipo carta */
-        }
-
-        .info-bloque h2 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: #2c3e50;
-            margin-bottom: 15px;
-            border-left: 4px solid #3498db; /* Un detallecito prolijo de línea al costado del título */
-            padding-left: 12px;
-        }
-
-        .info-bloque p {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.02rem;
-            color: #4a5568;
-            line-height: 1.7;
-            margin-bottom: 12px;
-        }
-
-        .info-bloque strong {
-            color: #2c3e50;
-            font-weight: 600;
-        }
-
-        .cierre-texto {
-            font-style: italic;
-            color: #718096;
-            margin-top: 15px;
-        }
-
-          /* ==========================================
-           TÍTULO DE LA SECCIÓN DE TESTIMONIOS
-           ========================================== */
-
-        .testimonios-seccion-titulo {
-            background-color: #f2f5f8; /* Mantiene el fondo suave unificado */
-            padding: 50px 20px 20px 20px;
-            text-align: center;
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        .testimonios-seccion-titulo h2 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 2rem;
-            font-weight: 700;
-            color: #2c3e50;
-            margin-bottom: 8px;
-        }
-
-        .subtitulo-testimonios {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1rem;
-            color: #718096;
-            margin-bottom: 20px;
-        }
-
-        /* ==========================================
-           ESTILOS PARA EL TESTIMONIO DESTACADO
-           ========================================== */
-
-        .testimonio-destacado {
-            background: #ffffff;
-            border-radius: 16px;
-            padding: 35px 30px;
-            max-width: 850px;
-            margin: 0 auto 40px auto; /* Lo centra y le deja espacio abajo con las otras tarjetas */
-            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-            border-left: 6px solid #3498db; /* Una franja prolija al costado que le da categoría */
-            text-align: left;
-            position: relative;
-        }
-
-        .testimonio-destacado .estrellas {
-            color: #f39c12;
-            font-size: 1.3rem;
-            margin-bottom: 15px;
-        }
-
-        .testimonio-destacado .texto-largo {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.02rem;
-            color: #4a5568;
-            line-height: 1.7;
-            margin-bottom: 15px;
-            font-style: italic;
-        }
-
-        .autor-destacado {
-            margin-top: 20px;
-            border-top: 1px solid #edf2f7;
-            padding-top: 15px;
-        }
-
-        .autor-destacado strong {
-            display: block;
-            color: #2c3e50;
-            font-size: 1rem;
-            font-weight: 700;
-        }
-
-        .autor-destacado span {
-            font-size: 0.85rem;
-            color: #a0aec0;
-        }
-        
-        /* ==========================================
-           ESTILOS SECCIÓN TESTIMONIOS (Google Maps)
-           ========================================== */
-
-        .testimonios-seccion {
-            background-color: #f2f5f8; /* Mantenemos el tono suave cálido */
-            padding: 60px 20px;
-            text-align: center;
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        .testimonios-seccion h2 {
-            font-size: 2rem;
-            font-weight: 700;
-            color: #2c3e50;
-            margin-bottom: 8px;
-        }
-
-        .subtitulo-testimonios {
-            font-size: 1rem;
-            color: #718096;
-            margin-bottom: 40px;
-        }
-
-        .testimonios-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .tarjeta-testimonio {
-            background: #ffffff;
-            border-radius: 12px;
-            padding: 25px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            text-align: left;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .estrellas {
-            color: #f39c12; /* Color dorado para las 5 estrellas */
-            font-size: 1.2rem;
-            margin-bottom: 12px;
-        }
-
-        .texto-testimonio {
-            font-size: 0.95rem;
-            color: #4a5568;
-            line-height: 1.6;
-            font-style: italic;
-            margin-bottom: 20px;
-        }
-
-        .autor-testimonio strong {
-            display: block;
-            color: #2c3e50;
-            font-size: 0.95rem;
-        }
-
-        .autor-testimonio span {
-            font-size: 0.8rem;
-            color: #a0aec0;
-        } 
-
-        /* BOTONES FLOTANTES INFERIORES (Sticky Buttons) */
-.floating-buttons {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(15, 23, 42, 0.9);
-            box-shadow: 0 -4px 12px rgba(0,0,0,0.22);
-            display: flex;
-            justify-content: space-around;
-            padding: 10px 15px;
-            z-index: 1000;
-            backdrop-filter: blur(5px);
-        }
-
-        .btn-float {
-            flex: 1;
-            text-align: center;
-            padding: 12px 10px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            color: #fff;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
-            transition: transform 0.1s ease;
-        }
-
-        .btn-float:active {
-            transform: scale(0.97);
-        }
-
-        .btn-whatsapp {background-color: #25d366;
-            margin-right: 8px;
-            position: relative;
-            z-index: 10;
-        }
-
-        .btn-call {
-            background-color: #1d4ed8;
-            margin-left: 8px;
-        }
-
-          @keyframes latidoSutil {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.07); }
-            100% { transform: scale(1); }
-        }
-
-        .btn-float {
-            animation: latidoSutil 4.5s infinite ease-in-out;
-        }
-        /* ==========================================
-           ESTILOS PIE DE PÁGINA (FOOTER)
-           ========================================== */
-
-        .footer-seccion {
-            background-color: #2c3e50; /* Un tono oscuro y sobrio para cerrar la web */
-            color: #cbd5e0;
-            padding: 30px 20px;
-            text-align: center;
-            font-family: 'Verdana', sans-serif; /* Tipografía Verdana limpia y legible */
-            font-size: 0.85rem;
-            line-height: 1.6;
-            border-top: 1px solid #e2e8f0;
-        }
-
-        .footer-contenido {
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-            .texto-golpe-vista {
-                font-size: 1.05rem !important;
-                line-height: 1.45 !important;
-                margin-bottom: 24px !important;
-            }
-
-            .btn-urgente {
-                width: 100%;
-                max-width: 340px;
-                padding: 16px 20px !important;
-                font-size: 0.98rem !important;
-            }
-
-            .badge-servicio {
-                font-size: 0.85rem !important;
-                padding: 10px 15px !important;
-            }
-         
-
-    /* Título principal más presente */
-    .hero h1, .hero .titulo-principal {
-        font-size: 4.2rem !important;
-        line-height: 1.20 !important;
-        margin-bottom: 20px !important;
-    }
-
-      /* Eslogan/Subtítulo intermedio */
-    .hero h2, .hero .eslogan {
-        font-size: 4rem !important;
-        line-height: 2 !important;
-        margin-bottom: 40px !important;
-}    
-    /* Párrafo descriptivo con mejor lectura */
-    .hero p, .hero .subtitulo {
-        font-size: 1.15rem !important;
-        line-height: 1.45 !important;
-        margin-bottom: 25px !important;
-    }
-
-    /* Recuadro de los servicios destacados */
-    .hero .caja-destacada,
-    .hero .servicio-destacado {
-        padding: 18px 15px !important;
-        font-size: 1.1rem !important;
-    }
-
-      /* Los botones flotantes se adaptan al ancho del celu */
-        .floating-buttons {
-           padding: 8px 10px;
-           gap: 10px;
-          }
-  
-        .btn-float {
-            font-size: 0.96rem;
-            padding: 18px 6px;
-            white-space: nowrap;
-        }
-        .floating-buttons {
-            padding: 8px 4px;
-            gap: 4px;
-        }
-        .btn-whatsapp {
-            position: relative;
-            z-index: 20;
-            margin-right: -2px;
-        }
-
-        iframe#netlify-badge {
-           display: none !important;
-          }
-        
-/* === ARREGLO PORTADA (COMPU Y CELU) === */
-.hero {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    text-align: center !important;
-    padding: 55px 20px 65px 20px !important;
-    gap: 14px !important;
-}
-
-.logo-container {
-    margin-bottom: 4px !important;
-}
-
-.marca-superior {
-    display: block !important;
-    font-size: 3.2rem !important;
-    line-height: 1.1 !important;
-    margin-bottom: 4px !important;
-}
-
-.slogan {
-    font-size: 0.95rem !important;
-    font-weight: 400 !important;
-    opacity: 0.85 !important;
-    margin: 0 !important;
-}
-
-.titulo-servicio {
-    font-size: 2.7rem !important;
-    line-height: 1.15 !important;
-    max-width: 750px !important;
-    margin: 4px auto !important;
-}
-
-.texto-golpe-vista {
-    font-size: 1.08rem !important;
-    line-height: 1.5 !important;
-    max-width: 620px !important;
-    margin: 0 auto 8px auto !important;
-}
-
-.btn-urgente {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 10px !important;
-    background-color: #25D366 !important;
-    color: #ffffff !important;
-    font-size: 1.05rem !important;
-    font-weight: 700 !important;
-    padding: 15px 34px !important;
-    border-radius: 50px !important;
-    text-decoration: none !important;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35) !important;
-    margin: 6px auto !important;
-}
-
-.btn-urgente:hover {
-    background-color: #1ebe5d !important;
-}
-
-.badge-servicio {
-    display: block !important;
-    width: fit-content !important;
-    margin: 14px auto 0 auto !important;
-    background: rgba(0, 0, 0, 0.45) !important;
-    color: #f3f4f6 !important;
-    font-size: 0.85rem !important;
-    padding: 8px 18px !important;
-    border-radius: 30px !important;
-}
-
-/* Ajustes exclusivos para celular */
-@media (max-width: 768px) {
-    .hero {
-        min-height: auto !important;
-        padding: 28px 18px 85px 18px !important;
-        gap: 10px !important;
-    }
-    .marca-superior {
-        font-size: 2.5rem !important;
-    }
-    .slogan {
-        font-size: 12px !important;
-        margin-bottom: 8px !important;
-    }
-    .titulo-servicio {
-        font-size: 1.5rem !important;
-        line-height: 1.15 !important;
-        margin-bottom: 14px !important;
-    }
-    .badge-servicio {
-        font-size: 0.78rem !important;
-        padding: 6px 14px !important;
-    }
-}
-
-    </style>
+    <title>Cremación de Mascotas en CABA y GBA | Hasta Luego Mascotas</title>
+    <meta name="description" content="Cremación 100% individual de perros y gatos en CABA y GBA. Retiro a domicilio, tarifa plana sin cobrar por peso y devolución de cenizas en mano. Atendemos 24 hs.">
+    <link rel="canonical" href="https://www.hastaluegomascotas.com.ar/">
+
+    <!-- Vista previa al compartir por WhatsApp o redes -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:url" content="https://www.hastaluegomascotas.com.ar/">
+    <meta property="og:title" content="Cremación de Mascotas en CABA y GBA | Hasta Luego Mascotas">
+    <meta property="og:description" content="Cremación 100% individual con retiro a domicilio, tarifa plana sin cobrar por peso y devolución en mano.">
+    <meta property="og:image" content="https://www.hastaluegomascotas.com.ar/imagen-Webportada.jpeg">
+
+    <link rel="icon" type="image/jpeg" href="favi.6.jpeg">
+    <link rel="preload" as="image" href="imagen-Webportada.jpeg">
+
+    <!-- Fuentes (una sola carga para evitar saltos y mejorar velocidad) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+
+    <!-- Tu hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5DWDT2CBMT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5DWDT2CBMT');
+    </script>
 </head>
 <body>
 
-    <!-- HERO / IMPACTO INICIAL -->
-  <header class="hero">
+    <!-- PORTADA / PRIMERA PANTALLA -->
+    <header class="hero">
         <div class="logo-container">
             <span class="marca-superior">Hasta Luego Mascotas</span>
             <p class="slogan">Un adiós con el amor que siempre le diste</p>
         </div>
 
-        <h1 class="titulo-servicio">Cremación de Mascotas</h1>
+        <h1 class="titulo-servicio">Cremación individual de mascotas en CABA y GBA</h1>
 
-        <!-- BOTÓN DIRECTO DE URGENCIA (Pegá acá el mismo link de WhatsApp que ya usás en tu botón flotante) -->
-       <a href="https://wa.me/5491162653338?text=Hola,%20necesito%20consultar%20por%20el%20servicio" class="btn-urgente" target="_blank" onclick="gtag('event', 'clic_whatsapp', { 'event_category': 'contacto', 'event_label': 'boton_portada' });">
-            <i class="fab fa-whatsapp fa-lg"></i> HABLANOS AHORA 
+        <p class="texto-golpe-vista">
+            Coordinamos el retiro en domicilio o veterinaria y te acompañamos en cada paso. Tarifa plana sin cobrar por peso.
+        </p>
+
+        <a href="https://wa.me/5491162653338?text=Hola,%20necesito%20consultar%20por%20el%20servicio%20de%20cremaci%C3%B3n%20individual." class="btn-urgente" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'clic_whatsapp', { 'event_category': 'contacto', 'event_label': 'boton_portada' });">
+            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.84 9.84 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.85-9.92 9.85Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.11.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+            </svg>
+            Consultar por WhatsApp
         </a>
 
-        <div class="badge-servicio">
-            <span>Todas las cremaciones son 100% individuales</span> • <strong>Atención inmediata</strong>
-        </div>
+        <p class="telefono-portada">
+            O llamá directo al <a href="tel:+5491162653338" onclick="gtag('event', 'click_llamada_web');">11 6265-3338</a>
+        </p>
+
+        <a href="#opiniones" class="badge-servicio">
+            <span class="badge-estrellas">★★★★★ 5,0 en Google (19 opiniones)</span> · <strong>100% individual · 24 hs</strong>
+        </a>
     </header>
 
-     <section class="opciones-seccion" id="servicios">
-       <h2 style="font-family: 'inter', san-serif; font-size: 2.8rem; color: #2c3e50; margin-bottom: 15px;">Nuestros Servicios</h2>
-     <div class="opciones-grid">
-        <!-- Tarjeta 1: Sin Retorno -->
-        <div class="tarjeta-opcion">
-            <div class="img-contenedor">
-                <img src="sinretorno.jpg" alt="Sin Retorno">
-            </div>
-            <h3>Sin Retorno</h3>
-            <p>Cremación individual con retiro del cuerpo. Pensado para quienes desean una despedida digna y cerrar un ciclo, sin la devolución de las cenizas.</p>
-        </div>
-
-        <!-- Tarjeta 2: Empaque Biodegradable -->
-        <div class="tarjeta-opcion">
-            <div class="img-contenedor">
-                <img src="bolsabiorenovada.jpeg" alt="Empaque Biodegradable">
-            </div>
-            <h3>Con Retorno "Empaque Biodegradable"</h3>
-            <p>Cremación individual con retiro del cuerpo. Las cenizas te son devueltas con el mayor cuidado en un empaque de papel biodegradable, ideal para una despedida natural y respetuosa.</p>
-        </div>
-
-        <!-- Tarjeta 3: Cajita Personalizada -->
-        <div class="tarjeta-opcion">
-            <div class="img-contenedor">
-                <img src="cajitax2.jpeg" alt="Cajita Personalizada">
-            </div>
-            <h3>Con Retorno "Cajita Personalizada"</h3>
-            <p><p>Un homenaje único y totalmente adaptado a tu deseo: las cenizas se entregan en una hermosa cajita de madera que podés personalizar con su foto, nombre o frase para recordarlo siempre con amor.</p></p>
-        </div>
-    </div>
-<!-- Tarjeta 4: Eutanasia Domiciliaria (Coordinación Veterinaria) -->
-        <div id="eutanasia" class="tarjeta-opcion">
-            <div>
-                <div class="img-contenedor">
-                    <img src="eutanasia.jpeg" alt="Asistencia Veterinaria Domiciliaria">
+    <main>
+        <!-- CÓMO FUNCIONA EN 3 PASOS -->
+        <section class="pasos-seccion" id="como-funciona">
+            <h2>Cómo funciona el servicio</h2>
+            <div class="pasos-grid">
+                <div class="tarjeta-paso">
+                    <span class="paso-numero">1</span>
+                    <h3>Nos escribís y confirmamos</h3>
+                    <p>Decinos tu barrio o localidad. Te confirmamos disponibilidad, franja de retiro y el valor total antes de coordinar.</p>
                 </div>
-                <h3>Eutanasia Domiciliaria</h3>
-                <p>Entendemos lo difícil que es tomar una decisión tan delicada. Te ayudamos a conectar con médicos veterinarios matriculados independientes para brindar una despedida asistida en la tranquilidad y privacidad de tu hogar.</p>
+                <div class="tarjeta-paso">
+                    <span class="paso-numero">2</span>
+                    <h3>Retiro y cremación individual</h3>
+                    <p>Retiramos a tu mascota en domicilio o veterinaria. Cada servicio es 100% individual en instalaciones autorizadas.</p>
+                </div>
+                <div class="tarjeta-paso">
+                    <span class="paso-numero">3</span>
+                    <h3>Devolución en mano</h3>
+                    <p>En las modalidades con retorno, coordinamos la entrega de las cenizas en mano en el empaque o cajita que elegiste.</p>
+                </div>
             </div>
-            <a href="https://wa.me/5491176435475?text=Hola%2C%20vengo%20de%20Hasta%20Luego%20Mascotas%20y%20necesito%20consultar%20por%20asistencia%20veterinaria%20a%20domicilio." target="_blank" rel="noopener noreferrer" class="btn-vet-whatsapp" onclick="gtag('event','clic_eutanacia');">
-                Hablar con el profesional
-            </a>
-        </div>  
-</section>
+        </section>
 
-<!-- SECCIÓN QUIÉNES SOMOS Y POR QUÉ ELEGIRNOS -->
-    <section class="info-seccion" id="conocenos">
-        <div class="info-contenedor">
-            
-            <div class="info-bloque">
-                <h2>¿Quiénes somos?</h2>
-                <p>Somos una familia dedicada a acompañar a otras familias en los momentos más difíciles. Entendemos que nuestras mascotas no son solo animales, sino miembros fundamentales de nuestro hogar, y nuestro propósito es brindarles una despedida a la altura del amor incondicional que nos dieron.</p>
+        <!-- OPCIONES DE SERVICIO -->
+        <section class="opciones-seccion" id="servicios">
+            <h2>Nuestros Servicios</h2>
+            <p class="subtitulo-seccion">Todas las opciones incluyen retiro a domicilio, cremación 100% individual y tarifa plana sin cobrar por peso.</p>
+
+            <div class="opciones-grid">
+                <!-- Tarjeta 1: Sin Retorno -->
+                <article class="tarjeta-opcion">
+                    <div class="img-contenedor">
+                        <img src="sinretorno.jpg" alt="Cremación individual sin retorno de cenizas" width="400" height="250" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Sin devolución de cenizas</h3>
+                    <p>Cremación individual con retiro del cuerpo. Pensado para quienes desean una despedida digna y cerrar un ciclo, sin la devolución de las cenizas.</p>
+                </article>
+
+                <!-- Tarjeta 2: Empaque Biodegradable -->
+                <article class="tarjeta-opcion">
+                    <div class="img-contenedor">
+                        <img src="bolsabiorenovada.jpeg" alt="Devolución de cenizas en empaque biodegradable" width="400" height="250" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Con devolución en empaque biodegradable</h3>
+                    <p>Cremación individual con retiro y entrega en mano. Las cenizas se devuelven en un empaque de papel biodegradable, ideal para una despedida natural y respetuosa.</p>
+                </article>
+
+                <!-- Tarjeta 3: Cajita Personalizada -->
+                <article class="tarjeta-opcion">
+                    <div class="img-contenedor">
+                        <img src="cajitax2.jpeg" alt="Urna cajita de madera personalizada con foto y nombre" width="400" height="250" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Con devolución en cajita personalizada</h3>
+                    <p>Un homenaje único: las cenizas se entregan en una cajita de madera que podés personalizar con su foto, nombre o frase para recordarlo siempre.</p>
+                </article>
+            </div>
+         </p>
+
+        <p class="nota-tarifa">
+                Tarifa plana sin cobrar por el peso de tu mascota. En algunas localidades del Gran Buenos Aires puede aplicar un adicional por distancia. Consultanos por WhatsApp para confirmar disponibilidad y el valor exacto en tu zona.
+            </p>
+
+            <p class="nota-eutanasia">
+                <strong>¿Necesitás eutanasia domiciliaria?</strong> Te ayudamos a coordinar con médicos veterinarios matriculados independientes para una despedida en la tranquilidad de tu hogar. <a href="https://wa.me/5491162653338?text=Hola,%20necesito%20consultar%20por%20eutanasia%20domiciliaria%20y%20cremaci%C3%B3n." target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'clic_whatsapp', { 'event_category': 'contacto', 'event_label': 'eutanasia_servicios' });">Escribinos por WhatsApp</a>.
+            </p>
+        </section>
+
+        <!-- QUIÉNES SOMOS Y POR QUÉ ELEGIRNOS -->
+        <section class="info-seccion" id="conocenos">
+            <div class="info-contenedor">
+                <div class="info-bloque">
+                    <h2>¿Quiénes somos?</h2>
+                    <p>Somos una familia dedicada a acompañar a otras familias en los momentos más difíciles. Entendemos que nuestras mascotas no son solo animales, sino miembros fundamentales de nuestro hogar, y nuestro propósito es brindarles una despedida a la altura del amor incondicional que nos dieron.</p>
+                </div>
+
+                <div class="info-bloque">
+                    <h2>¿Por qué lo hacemos?</h2>
+                    <p>Porque creemos que el respeto y la empatía son esenciales para cerrar un ciclo. Sabemos por experiencia propia lo que significa perder a un compañero fiel y, al no encontrar servicios que reflejen esa sensibilidad, decidimos crear Hasta Luego Mascotas. Lo hacemos para transformar el dolor en un recuerdo sereno, cuidando cada detalle con el mismo esmero con el que cuidamos a los nuestros.</p>
+                </div>
+
+                <div class="info-bloque">
+                    <h2>¿Por qué elegirnos?</h2>
+                    <p><strong>Acompañamiento empático:</strong> No somos solo un servicio, somos personas entendiendo a personas que atraviesan una pérdida.</p>
+                    <p><strong>Personalización y transparencia:</strong> Ofrecemos tarifa plana sin cobrar por peso, opciones en empaque biodegradable o urnas personalizadas, y seguimiento directo en cada paso.</p>
+                    <p><strong>Compromiso y respeto:</strong> Trabajamos con instalaciones autorizadas para asegurar que cada mascota reciba una cremación individual y la despedida digna que merece.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIOS / GOOGLE MAPS -->
+        <section id="opiniones" class="testimonios-seccion">
+            <div class="testimonios-seccion-titulo">
+                <h2>Palabras de quienes confían en nuestro acompañamiento</h2>
+                <div class="resumen-google">
+                    <span class="estrellas-resumen" aria-hidden="true">★★★★★</span>
+                    <strong>5,0 / 5</strong> · 23 opiniones reales en Google Maps
+                </div>
             </div>
 
-            <div class="info-bloque">
-                <h2>¿Por qué lo hacemos?</h2>
-                <p>Porque creemos que el respeto y la empatía son esenciales para cerrar un ciclo. Sabemos por experiencia propia lo que significa perder a un compañero fiel y, al no encontrar servicios que reflejen esa sensibilidad, decidimos crear Hasta Luego Mascotas. Lo hacemos para transformar el dolor en un recuerdo sereno, cuidando cada detalle con el mismo esmero con el que cuidamos a los nuestros.</p>
+            <div class="testimonio-destacado">
+                <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                <p class="texto-largo">
+                    "Quiero agradecer profundamente a todo el equipo la manera en que nos acompañaron en este momento tan doloroso. Despedir a un compañero de la vida nunca es fácil, y mucho menos cuando el compañero fue para mí mi hijo. Después de 16 años juntos, tener que decirle adiós fue uno de los momentos más difíciles que me tocó atravesar... Desde el primer momento encontré en ustedes algo fundamental: calidez, respeto, empatía y sobre todo mucha humanidad. No sentí que estaba atravesando simplemente un trámite, sino que estaban comprendiendo la importancia y el dolor que significaba esa despedida."
+                </p>
+                <p class="texto-largo">
+                    "Agradezco muchísimo el cuidado, la delicadeza y el acompañamiento durante todo el proceso. En medio de un momento tan triste, sentí que mi hijo fue tratado con amor y respeto, lo que significó muchísimo para mí. Gracias por hacer que una despedida tan dolorosa pudiera ser también un momento de paz y amor. Me llevo una enorme gratitud por la forma en que nos acompañaron y por haber cuidado de él hasta el último momento. Gracias de corazón."
+                </p>
+                <div class="autor-destacado">
+                    <strong>— T. U.</strong>
+                    <span>Reseña destacada de Google Maps</span>
+                </div>
             </div>
 
-            <div class="info-bloque">
-                <h2>¿Por qué elegirnos?</h2>
-                <p><strong>Acompañamiento empático:</strong> No somos solo un servicio, somos personas entendiendo a personas que atraviesan una pérdida.</p>
-                <p><strong>Personalización:</strong> Ofrecemos opciones únicas, como urnas personalizadas, para que el homenaje sea tan especial como lo fue su vida junto a ustedes.</p>
-                <p><strong>Compromiso y respeto:</strong> Nos encargamos de todo el proceso con la máxima profesionalidad y sensibilidad, garantizando que cada mascota reciba la despedida digna que merece.</p>
-               
+            <div class="testimonios-grid">
+                <article class="tarjeta-testimonio">
+                    <div>
+                        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="texto-testimonio">"Me sentí acompañada y comprendida. Nuestras mascotas son parte de nuestra familia y no todos lo entienden. Muchas gracias por todo."</p>
+                    </div>
+                    <div class="autor-testimonio">
+                        <strong>— Pau</strong>
+                        <span>Reseña en Google Maps</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-testimonio">
+                    <div>
+                        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="texto-testimonio">"Excelente servicio de cremación de mascotas dirigida por seres humanos cálidos y contenedores. Estoy realmente satisfecha con las urnas y el retrato de mi fiel llamado K.A. La impresión de la huella no lo esperaba, me encantó, gracias."</p>
+                    </div>
+                    <div class="autor-testimonio">
+                        <strong>— A. T.</strong>
+                        <span>Reseña en Google Maps</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta-testimonio">
+                    <div>
+                        <div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="texto-testimonio">"Excelente. Se nota que saben que no es solo un animal, sino que es un miembro de la familia y muy agradecida por su buen trato, su respeto y calidez."</p>
+                    </div>
+                    <div class="autor-testimonio">
+                        <strong>— L. U.</strong>
+                        <span>Reseña en Google Maps</span>
+                    </div>
+                </article>
             </div>
 
-        </div>
-
-    <!-- TÍTULO DE LA SECCIÓN DE TESTIMONIOS -->
-     <section id="opiniones" class="testimonios-seccion">
-    <div class="testimonios-seccion-titulo">
-        <h2>Palabras de quienes confían en nuestro acompañamiento</h2>
-        <p class="subtitulo-testimonios">Opiniones reales de familias en Google Maps</p>
-    </div>
-
-  <!-- TESTIMONIO DESTACADO -->
-    <div class="testimonio-destacado">
-        <div class="estrellas">★★★★★</div>
-        <p class="texto-largo">
-            "Quiero agradecer profundamente a todo el equipo la manera en que nos acompañaron en este momento tan doloroso. Despedir a un compañero de la vida nunca es fácil, y mucho menos cuando el compañero fue para mí mi hijo. Después de 16 años juntos, tener que decirle adiós fue uno de los momentos más difíciles que me tocó atravesar... Desde el primer momento encontré en ustedes algo fundamental: calidez, respeto, empatía y sobre todo mucha humanidad. No sentí que estaba atravesando simplemente un trámite, sino que estaban comprendiendo la importancia y el dolor que significaba esa despedida. 
-        </p>
-        <p class="texto-largo">
-            Agradezco muchísimo el cuidado, la delicadeza y el acompañamiento durante todo el proceso. En medio de un momento tan triste, sentí que mi hijo fue tratado con amor y respeto, lo que significó muchísimo para mí. Gracias por hacer que una despedida tan dolorosa pudiera ser también un momento de paz y amor. Me llevo una enorme gratitud por la forma en que nos acompañaron y por haber cuidado de él hasta el último momento. Gracias de corazón."
-        </p>
-        <div class="autor-destacado">
-            <strong>— T. U.</strong>
-            <span>Reseña destacada de Google Maps</span>
-        </div>
-    </div>
-
-
-    <!-- SECCIÓN TESTIMONIOS Y OPINIONES -->
-    <section class="testimonios-seccion">
-        <div class="testimonios-grid">
-            
-          <!-- Comentario 1 (Pau) -->
-        <div class="tarjeta-testimonio">
-            <div class="estrellas">★★★★★</div>
-            <p class="texto-testimonio">"Me sentí acompañada y comprendida. Nuestras mascotas son parte de nuestra familia y no todos lo entienden. Muchas gracias por todo."</p>
-            <div class="autor-testimonio">
-                <strong>— Pau</strong>
-                <span>Reseña en Google Maps</span>
+            <div class="cta-resenas">
+                <a href="https://maps.app.goo.gl/n1N4do2yYWfDCeMR6?g_st=awb" target="_blank" rel="noopener noreferrer" class="btn-maps">
+                    Ver las 23 opiniones en Google Maps
+                </a>
             </div>
-        </div>
+        </section>
 
-       <!-- Comentario 2 (AT) -->
-        <div class="tarjeta-testimonio">
-            <div class="estrellas">★★★★★</div>
-            <p class="texto-testimonio">"Excelente servicio de cremación de mascotas dirigida por seres humanos cálidos y contenedores. Estoy realmente satisfecha con las urnas y el retrato de mi fiel llamado K.A. La impresión de la huella no lo esperaba, me encantó, gracias."</p>
-            <div class="autor-testimonio">
-                <strong>— A. T.</strong>
-                <span>Reseña en Google Maps</span>
+        <!-- PREGUNTAS FRECUENTES -->
+        <section class="faq-seccion" id="preguntas">
+            <h2>Preguntas frecuentes antes del retiro</h2>
+            <div class="faq-lista">
+                <details>
+                    <summary>¿Llegan a mi barrio o localidad?</summary>
+                    <p>Cubrimos todos los barrios de CABA y gran parte de GBA. Decinos tu localidad por WhatsApp y te confirmamos al instante disponibilidad y franja de retiro.</p>
+                </details>
+                <details>
+                    <summary>¿Pueden retirar en una veterinaria?</summary>
+                    <p>Sí, coordinamos tanto retiros a domicilio particular como directamente en clínicas y guardias veterinarias.</p>
+                </details>
+                <details>
+                    <summary>¿El precio cambia según el peso de la mascota?</summary>
+                    <p>No. Trabajamos con tarifa plana sin cobrar extra por peso en perros y gatos. Te confirmamos el importe final antes de realizar el retiro.</p>
+                </details>
+                <details>
+                    <summary>¿Cuándo y cómo recibo las cenizas?</summary>
+                    <p>En las opciones con devolución coordinamos la entrega en mano según tu zona y disponibilidad, dentro del empaque biodegradable o la cajita personalizada elegida.</p>
+                </details>
+                <details>
+                    <summary>¿Cómo garantizan que la cremación es individual?</summary>
+                    <p>Cada servicio se realiza exclusivamente de manera individual en instalaciones autorizadas, con identificación desde el momento del retiro.</p>
+                </details>
+                <details>
+                    <summary>¿Coordinan eutanasia domiciliaria?</summary>
+                    <p>Sí. Si necesitás eutanasia domiciliaria antes del retiro, escribinos por WhatsApp y te conectamos con médicos veterinarios matriculados independientes para brindar una despedida en la tranquilidad de tu hogar.</p>
+                </details>
             </div>
-        </div>
 
-       <!-- Comentario 3 (L. U.) -->
-        <div class="tarjeta-testimonio">
-            <div class="estrellas">★★★★★</div>
-            <p class="texto-testimonio">"Excelente. Se nota que saben que no es solo un animal, sino que es un miembro de la familia y muy agradecida por su buen trato, su respeto y calidez."</p>
-            <div class="autor-testimonio">
-                <strong>— L. U.</strong>
-                <span>Reseña en Google Maps</span>
+            <div class="faq-cta">
+                <a href="https://wa.me/5491162653338?text=Hola,%20tengo%20una%20consulta%20sobre%20el%20servicio." class="btn-urgente" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'clic_whatsapp', { 'event_category': 'contacto', 'event_label': 'boton_faq' });">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.84 9.84 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.85-9.92 9.85Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.11.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+                    </svg>
+                    Consultar disponibilidad ahora
+                </a>
             </div>
-        </div>
+        </section>
 
-        </div>
-     </section>
-    </section>
+        <!-- ZONAS DE COBERTURA (SEO LOCAL) -->
+        <section class="cobertura-seccion" id="cobertura">
+            <h2>Zonas de cobertura</h2>
+            <p>
+                <strong>CABA (todos los barrios)</strong>, Vicente López, San Isidro, San Fernando, San Martín, Tres de Febrero, La Matanza, Avellaneda, Lanús, Lomas de Zamora, Bernal y Don Bosco.
+                <br>Si estás en otra localidad cercana, consultanos por WhatsApp para confirmar disponibilidad y si aplica un adicional por distancia.
+            </p>
+        </section>
+    </main>
 
-        <!-- BOTONES FLOTANTES FIJOS ABAJO (El secreto de la conversión) -->
-    <div class="floating-buttons">
-<a href="https://wa.me/5491162653338?text=Hola,%20necesito%20consultar%20por%20el%20servicio" class="btn-float btn-whatsapp" id="btn-whatsapp-flotante" onclick="gtag('event', 'clic_whatsapp', { 'event_category': 'contacto', 'event_label': 'WhatsApp Flotante General' });" target="_blank" rel="noopener noreferrer">
-    <i class="fab fa-whatsapp fa-lg"></i> RESPONDEMOS 24 hs
-</a>
-        <!-- Reemplazar número para llamada directa -->
-        <a href="tel:+5491162653338" class="btn-float btn-call" onclick="gtag('event', 'click_llamada_web');">
-        <i class="fa-solid fa-phone"></i> Atencion Inmediata
-
-        </a>
-    </div>
-
-    <!-- PIE DE PÁGINA (FOOTER) -->
+    <!-- PIE DE PÁGINA -->
     <footer class="footer-seccion">
         <div class="footer-contenido">
             <p>
-                &copy; 2026 Hasta Luego Mascotas. Todos los derechos reservados. | Servicio de logística, traslado y gestión de cremación para mascotas en CABA y GBA. Operamos con instalaciones autorizadas. | 
-                <a href="https://www.buenosaires.gob.ar/defensaconsumidor" target="_blank" rel="noopener">Defensa del Consumidor CABA</a>.
+                &copy; 2026 Hasta Luego Mascotas. Todos los derechos reservados. | Servicio de logística, traslado y gestión de cremación individual para mascotas en CABA y GBA. Operamos con instalaciones autorizadas.
+            </p>
+            <p>
+                Teléfono y WhatsApp: <a href="tel:+5491162653338" onclick="gtag('event', 'click_llamada_web');">11 6265-3338</a> |
+                <a href="https://www.buenosaires.gob.ar/defensaconsumidor" target="_blank" rel="noopener noreferrer">Defensa del Consumidor CABA</a>
             </p>
         </div>
     </footer>
+
+    <!-- BARRA FIJA INFERIOR -->
+    <nav class="floating-buttons" aria-label="Contacto rápido">
+        <a href="https://wa.me/5491162653338?text=Hola,%20necesito%20consultar%20por%20el%20servicio" class="btn-float btn-whatsapp" id="btn-whatsapp-flotante" aria-label="Escribir por WhatsApp" onclick="gtag('event', 'clic_whatsapp', { 'event_category': 'contacto', 'event_label': 'WhatsApp Flotante General' });" target="_blank" rel="noopener noreferrer">
+            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.15 1.59 5.96L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.84 9.84 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.85-9.92 9.85Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.11.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+            </svg>
+            <span>WhatsApp</span>
+        </a>
+        <a href="tel:+5491162653338" class="btn-float btn-call" aria-label="Llamar por teléfono" onclick="gtag('event', 'click_llamada_web');">
+            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z"/>
+            </svg>
+            <span>Llamar</span>
+        </a>
+    </nav>
 
 </body>
 </html>
